@@ -44,7 +44,7 @@ The project requires the following Python packages:
 
 1. **Clone or Download the Repository**
    ```
-   git clone <repository-url>
+   git clone https://github.com/Kodarrr/AI-Project.git
    cd AI_Project_Final
    ```
 
